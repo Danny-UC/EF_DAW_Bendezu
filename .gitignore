@@ -1,0 +1,44 @@
+# Dependencias
+node_modules/
+.pnp
+.pnp.js
+
+# Build de producción
+dist/
+build/
+.vite/
+
+# Variables de entorno locales (la URL base de ejemplo se versiona en .env.example)
+.env.local
+.env.*.local
+
+# Testing y cobertura
+coverage/
+.nyc_output/
+junit.xml
+test-results/
+
+# Cypress
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# Editores / sistema operativo
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Cache / misc
+.cache/
+*.tsbuildinfo

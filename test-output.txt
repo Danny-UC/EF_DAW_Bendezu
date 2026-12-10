@@ -1,0 +1,6 @@
+◇ injected env (2) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+Test Suites: 13 passed, 13 total
+Tests:       74 passed, 74 total
+Snapshots:   0 total
+Time:        15.04 s, estimated 17 s
+Ran all test suites.
