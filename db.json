@@ -1,0 +1,269 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "title": "Congreso Internacional de Inteligencia Artificial",
+      "type": "conferencia",
+      "date": "2026-12-18",
+      "time": "09:00",
+      "location": "Auditorio Central – Campus Norte",
+      "modality": "presencial",
+      "speaker": "Dra. Lucía Ramírez",
+      "capacity": 120,
+      "description": "Encuentro académico sobre los avances de la inteligencia artificial, sus aplicaciones en la industria y los retos éticos que plantea para las universidades.",
+      "createdAt": "2026-11-02T15:30:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Taller de React y Aplicaciones SPA",
+      "type": "taller",
+      "date": "2027-01-14",
+      "time": "15:00",
+      "location": "Laboratorio de Cómputo A-302",
+      "modality": "presencial",
+      "speaker": "Ing. Marco Salazar",
+      "capacity": 30,
+      "description": "Taller práctico para construir una aplicación de página única con React, React Router, hooks y consumo de servicios REST con Axios.",
+      "createdAt": "2026-11-10T18:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Seminario de Investigación Científica",
+      "type": "seminario",
+      "date": "2026-12-20",
+      "time": "10:30",
+      "location": "Sala de Posgrado – Pabellón B",
+      "modality": "hibrido",
+      "speaker": "Dr. Alberto Fuentes",
+      "capacity": 45,
+      "description": "Seminario orientado a estudiantes y docentes sobre formulación de proyectos, metodología de investigación y publicación de resultados académicos.",
+      "createdAt": "2026-11-12T14:15:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Conferencia: Ética y Futuro de la IA",
+      "type": "conferencia",
+      "date": "2027-02-05",
+      "time": "11:00",
+      "location": "Zoom institucional",
+      "modality": "virtual",
+      "speaker": "Dra. Elena Castro",
+      "capacity": 200,
+      "description": "Conferencia abierta sobre el impacto social de la inteligencia artificial, la privacidad, el sesgo algorítmico y la responsabilidad profesional.",
+      "createdAt": "2026-11-18T09:45:00.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Taller de Escritura Académica",
+      "type": "taller",
+      "date": "2027-01-22",
+      "time": "09:00",
+      "location": "Aula 205 – Facultad de Humanidades",
+      "modality": "presencial",
+      "speaker": "Mg. Rosa Vega",
+      "capacity": 25,
+      "description": "Taller para fortalecer la redacción de artículos académicos, el uso de citas y la organización de ideas en textos universitarios.",
+      "createdAt": "2026-11-22T16:20:00.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Seminario de Emprendimiento Universitario",
+      "type": "seminario",
+      "date": "2027-03-06",
+      "time": "16:00",
+      "location": "Auditorio Menor – Campus Sur",
+      "modality": "hibrido",
+      "speaker": "Lic. Jorge Mendoza",
+      "capacity": 60,
+      "description": "Espacio de diálogo sobre modelos de negocio, innovación y herramientas para convertir proyectos académicos en emprendimientos sostenibles.",
+      "createdAt": "2026-11-28T11:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "title": "Congreso de Ingeniería Sostenible",
+      "type": "conferencia",
+      "date": "2027-03-19",
+      "time": "08:30",
+      "location": "Centro de Convenciones – Campus Norte",
+      "modality": "presencial",
+      "speaker": "Dra. Paula Chávez",
+      "capacity": 150,
+      "description": "Congreso que reúne proyectos de ingeniería orientados a la sostenibilidad, la eficiencia energética y la gestión responsable de recursos.",
+      "createdAt": "2026-12-01T10:10:00.000Z"
+    }
+  ],
+  "participants": [
+    {
+      "id": 1,
+      "code": "20231045",
+      "firstName": "Valeria",
+      "lastName": "Torres Rojas",
+      "email": "valeria.torres@universidad.edu.pe",
+      "role": "estudiante",
+      "program": "Ingeniería de Sistemas",
+      "createdAt": "2026-11-05T14:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "code": "20220789",
+      "firstName": "Diego",
+      "lastName": "Fernández Ruiz",
+      "email": "diego.fernandez@universidad.edu.pe",
+      "role": "estudiante",
+      "program": "Administración de Empresas",
+      "createdAt": "2026-11-06T15:10:00.000Z"
+    },
+    {
+      "id": 3,
+      "code": "45872136",
+      "firstName": "Carmen",
+      "lastName": "Salinas Paredes",
+      "email": "carmen.salinas@universidad.edu.pe",
+      "role": "docente",
+      "program": "Facultad de Ingeniería",
+      "createdAt": "2026-11-07T09:30:00.000Z"
+    },
+    {
+      "id": 4,
+      "code": "20211562",
+      "firstName": "Andrés",
+      "lastName": "Quispe Mamani",
+      "email": "andres.quispe@universidad.edu.pe",
+      "role": "estudiante",
+      "program": "Derecho",
+      "createdAt": "2026-11-08T17:40:00.000Z"
+    },
+    {
+      "id": 5,
+      "code": "46214578",
+      "firstName": "Luis",
+      "lastName": "Paredes Soto",
+      "email": "luis.paredes@universidad.edu.pe",
+      "role": "docente",
+      "program": "Facultad de Ciencias Económicas",
+      "createdAt": "2026-11-09T12:20:00.000Z"
+    },
+    {
+      "id": 6,
+      "code": "20233456",
+      "firstName": "Camila",
+      "lastName": "Rojas Delgado",
+      "email": "camila.rojas@universidad.edu.pe",
+      "role": "estudiante",
+      "program": "Psicología",
+      "createdAt": "2026-11-10T08:15:00.000Z"
+    },
+    {
+      "id": 7,
+      "code": "20218903",
+      "firstName": "Mateo",
+      "lastName": "Herrera Lozano",
+      "email": "mateo.herrera@universidad.edu.pe",
+      "role": "estudiante",
+      "program": "Ingeniería de Sistemas",
+      "createdAt": "2026-11-11T19:00:00.000Z"
+    },
+    {
+      "id": 8,
+      "code": "48751236",
+      "firstName": "Patricia",
+      "lastName": "Guillén Ortiz",
+      "email": "patricia.guillen@universidad.edu.pe",
+      "role": "docente",
+      "program": "Facultad de Humanidades",
+      "createdAt": "2026-11-12T13:35:00.000Z"
+    }
+  ],
+  "enrollments": [
+    {
+      "id": 1,
+      "eventId": 1,
+      "participantId": 1,
+      "enrolledAt": "2026-11-15T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "eventId": 1,
+      "participantId": 4,
+      "enrolledAt": "2026-11-16T11:20:00.000Z"
+    },
+    {
+      "id": 3,
+      "eventId": 1,
+      "participantId": 6,
+      "enrolledAt": "2026-11-17T09:05:00.000Z"
+    },
+    {
+      "id": 4,
+      "eventId": 1,
+      "participantId": 7,
+      "enrolledAt": "2026-11-18T16:45:00.000Z"
+    },
+    {
+      "id": 5,
+      "eventId": 2,
+      "participantId": 1,
+      "enrolledAt": "2026-11-19T14:10:00.000Z"
+    },
+    {
+      "id": 6,
+      "eventId": 2,
+      "participantId": 2,
+      "enrolledAt": "2026-11-20T15:30:00.000Z"
+    },
+    {
+      "id": 7,
+      "eventId": 2,
+      "participantId": 7,
+      "enrolledAt": "2026-11-21T10:40:00.000Z"
+    },
+    {
+      "id": 8,
+      "eventId": 3,
+      "participantId": 3,
+      "enrolledAt": "2026-11-22T08:50:00.000Z"
+    },
+    {
+      "id": 9,
+      "eventId": 3,
+      "participantId": 5,
+      "enrolledAt": "2026-11-23T12:15:00.000Z"
+    },
+    {
+      "id": 10,
+      "eventId": 3,
+      "participantId": 8,
+      "enrolledAt": "2026-11-24T17:25:00.000Z"
+    },
+    {
+      "id": 11,
+      "eventId": 5,
+      "participantId": 6,
+      "enrolledAt": "2026-11-25T11:45:00.000Z"
+    },
+    {
+      "id": 12,
+      "eventId": 6,
+      "participantId": 2,
+      "enrolledAt": "2026-11-26T09:55:00.000Z"
+    },
+    {
+      "id": 13,
+      "eventId": 6,
+      "participantId": 5,
+      "enrolledAt": "2026-11-27T14:05:00.000Z"
+    },
+    {
+      "id": 14,
+      "eventId": 4,
+      "participantId": 1,
+      "enrolledAt": "2026-11-28T10:30:00.000Z"
+    },
+    {
+      "id": 15,
+      "eventId": 7,
+      "participantId": 4,
+      "enrolledAt": "2026-11-29T16:00:00.000Z"
+    }
+  ]
+}
